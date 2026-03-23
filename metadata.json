@@ -1,0 +1,5 @@
+{
+  "name": "Lila - Claire's Assistant",
+  "description": "A voice-enabled assistant named Lila that provides information about Claire Fravel's professional background using Gemini Live API.",
+  "requestFramePermissions": ["microphone"]
+}
